@@ -11,17 +11,18 @@ export const BUSINESS_PARTNERS = [
   { name: 'OKAUTO VARUOSAD OÜ', address: 'Kopli 27, Tallinn' },
   { name: 'OÜ AUTOAED GRUPP', address: 'Tähesaju 27/29, Tallinn' },
   { name: 'JABPOINT OÜ', address: 'Plaasi 2, Tallinn' },
-  { name: 'Koval Company OÜ', address: 'Paavli 4, Tallinn' },
+  { name: 'Koval Company OÜ', address: 'Roo 4, Tallinn' },
   { name: 'WER Autoremont OÜ', address: 'Heina 33, Tallinn' },
-  { name: 'Auto colourist', address: 'Ülase tänav 10, Tallinn' },
   {
     name: 'Ida Autoklad OÜ',
-    address: 'Olevi tn. 31, Kohtla-Järve, Ida-Virumaa',
+    address: 'Ehitajate tn. 120, Kohtla-Järve, Ida-Virumaa',
   },
   { name: 'JabPoint 2', address: 'Mustjõe 39, Tallinn' },
   { name: 'Kaptel Grupp OÜ', address: 'Lume 4, Tallinn' },
-  { name: 'KLN DEVELOPMENTS OÜ', address: 'Käevuri 1, Tallinn' },
+  { name: 'KLN DEVELOPMENTS OÜ', address: 'Maleva tn. 2G, Tallinn' },
   { name: 'ABCautovaruosad', address: 'Noorte 2, Maardu' },
+  { name: 'LeonCars OÜ', address: 'Suur-Sõjamäe 29A, BOX 38, Tallinn' },
+  { name: 'Good Car OÜ', address: 'Turu 2, Kohtla-Järve' },
 ];
 
 // Translations moved to src/i18n/ui.ts
